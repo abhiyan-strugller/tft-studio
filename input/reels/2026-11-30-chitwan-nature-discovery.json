@@ -1,0 +1,42 @@
+{
+ "slug": "2026-11-30-chitwan-nature-discovery",
+ "seed": 823,
+ "slides": [
+  {
+   "photo": "chitwan",
+   "kicker": "Nepal Cultural & Nature Discovery",
+   "text": "Culture, mountains and wildlife",
+   "sub": "8 days, private to your group.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "sarangkot",
+   "text": "Sunrise at Sarangkot",
+   "sub": "Day 4, above Pokhara.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-jungle",
+   "text": "Chitwan National Park",
+   "sub": "Nepal's first national park, 1973.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-vid-rhino1",
+   "text": "A full day of jungle safari",
+   "sub": "One-horned rhinos are almost certain.",
+   "seconds": 4.5,
+   "move": "out"
+  },
+  {
+   "end": true,
+   "photo": "chitwan",
+   "text": "Plan your 8 days in Nepal",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}

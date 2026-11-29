@@ -1,0 +1,49 @@
+{
+ "slug": "2026-11-30-mera-peak",
+ "seed": 512,
+ "slides": [
+  {
+   "photo": "exp-mera-peak",
+   "kicker": "Mera Peak Expedition",
+   "text": "A first step into mountaineering",
+   "sub": "Mera Peak, 6,476 m",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-exp-mera-lukla",
+   "text": "Fly to Lukla, 2,860 m",
+   "sub": "Day 2 of 20.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-exp-mera-hinku",
+   "text": "Into the Hinku valley",
+   "sub": "One of Nepal's least-visited valleys.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-exp-mera-bc",
+   "text": "Training at camp",
+   "sub": "Crampons and ropes before the summit.",
+   "seconds": 4,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-exp-mera-glacier",
+   "text": "Summit day, about 12 hours",
+   "sub": "Day 14 — Mera Peak, 6,476 m.",
+   "seconds": 4,
+   "move": "out"
+  },
+  {
+   "end": true,
+   "photo": "exp-mera-peak",
+   "text": "Plan your Mera Peak climb",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}
