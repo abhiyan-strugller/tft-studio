@@ -1,0 +1,43 @@
+{
+ "slug": "2026-12-01-kailash-charan-sparsha",
+ "seed": 1201,
+ "slides": [
+  {
+   "photo": "kailash",
+   "kicker": "Mount Kailash Charan Sparsha",
+   "text": "Sacred to four faiths",
+   "sub": "13 days from Kathmandu.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-tibet",
+   "text": "Up onto the Tibetan plateau",
+   "sub": "Rest days at Kyirong and Saga to acclimatise.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "blog-kailash-fire-horse-2026-cover",
+   "text": "Lake Mansarovar, 4,600 m",
+   "sub": "Day 6 of 13.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "kailash",
+   "text": "The parikrama: about 52 km",
+   "sub": "Three days, over the Dolma-La Pass, 5,630 m.",
+   "seconds": 4,
+   "move": "out",
+   "focus_y": 0.4
+  },
+  {
+   "end": true,
+   "photo": "gallery-tibet",
+   "text": "From USD 1,750 per person",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}

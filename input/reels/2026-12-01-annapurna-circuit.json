@@ -1,0 +1,50 @@
+{
+ "slug": "2026-12-01-annapurna-circuit",
+ "seed": 1218,
+ "slides": [
+  {
+   "photo": "trek-circuit",
+   "kicker": "Annapurna Circuit Trek",
+   "text": "All the way around Annapurna",
+   "sub": "19 days, private to your group.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-trek-circuit-manang",
+   "text": "The Manang valley",
+   "sub": "Days 8–9: Manang, 3,540 m, and a rest day.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "trek-circuit",
+   "text": "Thorong La, 5,416 m",
+   "sub": "Day 12: a 3 am start, no technical climbing.",
+   "seconds": 4,
+   "move": "out",
+   "focus_x": 0.35
+  },
+  {
+   "photo": "gallery-trek-circuit-muktinath",
+   "text": "Down to sacred Muktinath",
+   "sub": "The same day, at 3,800 m.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-trek-circuit-tatopani",
+   "text": "Tatopani and its hot springs",
+   "sub": "Day 15, back down at 1,200 m.",
+   "seconds": 4,
+   "move": "in"
+  },
+  {
+   "end": true,
+   "photo": "gallery-trek-circuit-manang",
+   "text": "Plan your spring circuit",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}
