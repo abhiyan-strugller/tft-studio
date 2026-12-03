@@ -1,0 +1,11 @@
+{
+ "slug": "2026-12-04-everest-helicopter",
+ "seed": 1204,
+ "slides": [
+  {"photo": "trek-helicopter", "text": "Everest, without the long walk", "sub": "4 days, private to your group.", "seconds": 4.5, "move": "in"},
+  {"photo": "blog-everest-helicopter-guide-cover", "text": "Above the clouds", "sub": "Day 3: a helicopter chartered only for you.", "seconds": 4, "move": "right"},
+  {"photo": "gallery-trek-ebc-kalapathar", "text": "Land on Kala Patthar, 5,545 m", "sub": "15–20 minutes facing Everest.", "seconds": 4, "move": "out"},
+  {"photo": "gallery-trek-heli-gokyo-aerial", "text": "Over the Gokyo Lakes", "sub": "A flyover of the turquoise lakes.", "seconds": 4, "move": "left"},
+  {"end": true, "photo": "trek-helicopter", "text": "See Everest with your family", "sub": "WhatsApp +977 985-1007885", "seconds": 4}
+ ]
+}

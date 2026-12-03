@@ -1,0 +1,12 @@
+{
+ "slug": "2026-12-04-kathmandu-heritage",
+ "seed": 3317,
+ "slides": [
+  {"photo": "kathmandu-durbar", "kicker": "Kathmandu Heritage & Culture", "text": "Three royal cities in 3 days", "sub": "Private to your family.", "seconds": 4.5, "move": "in"},
+  {"photo": "gallery-swayambhunath", "text": "Swayambhunath", "sub": "Day 1, above the city.", "seconds": 4, "move": "right"},
+  {"photo": "gallery-patan-art", "text": "Patan Durbar Square", "sub": "Day 2, the city of artisans.", "seconds": 4, "move": "left"},
+  {"photo": "bhaktapur", "text": "Bhaktapur Durbar Square", "sub": "Day 3, before your flight.", "seconds": 4, "move": "out"},
+  {"photo": "gallery-bhaktapur-square", "text": "Every entry fee included", "sub": "Private vehicle and guide throughout.", "seconds": 4, "move": "in"},
+  {"end": true, "photo": "gallery-patan-art", "text": "Plan your heritage days", "sub": "WhatsApp +977 985-1007885", "seconds": 4}
+ ]
+}
