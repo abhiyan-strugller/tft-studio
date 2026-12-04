@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-05-bhutan-7-days",
+ "seed": 1205,
+ "slides": [
+  {
+   "photo": "paro",
+   "kicker": "Bhutan",
+   "text": "Seven days in Bhutan",
+   "sub": "Private to your family.",
+   "seconds": 4,
+   "move": "in"
+  },
+  {
+   "photo": "thimphu",
+   "text": "Two days in Thimphu",
+   "sub": "The unhurried capital.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "punakha",
+   "text": "Punakha Dzong",
+   "sub": "Day 4: over the Dochula Pass.",
+   "seconds": 4,
+   "move": "out"
+  },
+  {
+   "photo": "gallery-bhutan-tigernest",
+   "text": "The Tiger's Nest",
+   "sub": "Some 900 m above the valley.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "end": true,
+   "photo": "bhutan",
+   "text": "Plan your Bhutan journey",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}

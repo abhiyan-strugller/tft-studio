@@ -1,0 +1,49 @@
+{
+ "slug": "2026-12-05-poon-hill",
+ "seed": 5512,
+ "slides": [
+  {
+   "photo": "trek-poonhill",
+   "kicker": "Annapurna, Nepal",
+   "text": "Sunrise from Poon Hill",
+   "sub": "3,210 m. 9 days, private.",
+   "seconds": 4,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-trek-poon-ulleri",
+   "text": "Stone steps, mountain villages",
+   "sub": "Day 4: up to Ghorepani.",
+   "seconds": 3.5,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-trek-poon-ghorepani",
+   "text": "Rhododendron forest",
+   "sub": "In spring it turns pink.",
+   "seconds": 3.5,
+   "move": "out"
+  },
+  {
+   "photo": "gallery-trek-abc-poonhill",
+   "text": "Peaks turn gold at dawn",
+   "sub": "Day 5: up before first light.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-trek-poon-ghandruk",
+   "text": "Ghandruk",
+   "sub": "Day 6: a living Gurung village.",
+   "seconds": 3.5,
+   "move": "in"
+  },
+  {
+   "end": true,
+   "photo": "trek-poonhill",
+   "text": "Your family's first Himalayan trek",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}
