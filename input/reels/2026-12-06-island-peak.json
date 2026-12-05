@@ -1,0 +1,49 @@
+{
+ "slug": "2026-12-06-island-peak",
+ "seed": 6388,
+ "slides": [
+  {
+   "photo": "exp-island-peak",
+   "kicker": "Island Peak · Imja Tse",
+   "text": "Your first Himalayan summit",
+   "sub": "6,187 m. 16 days, private.",
+   "seconds": 4,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-trek-ebc-namche",
+   "text": "Namche Bazaar",
+   "sub": "Day 5: a rest day to acclimatise.",
+   "seconds": 3.5,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-trek-ebc-tengboche",
+   "text": "Tengboche Monastery",
+   "sub": "Day 6: 3,870 m.",
+   "seconds": 3.5,
+   "move": "out"
+  },
+  {
+   "photo": "gallery-exp-island-chukung",
+   "text": "The Chukung valley",
+   "sub": "Day 9: 4,720 m, below the peak.",
+   "seconds": 3.5,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-exp-island-lhotse",
+   "text": "Summit day, 6,187 m",
+   "sub": "Day 11: Lhotse fills the sky.",
+   "seconds": 4,
+   "move": "in"
+  },
+  {
+   "end": true,
+   "photo": "gallery-exp-island-bc",
+   "text": "Ready for crampons and a fixed rope?",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-06-pokhara-nagarkot",
+ "seed": 6121,
+ "slides": [
+  {
+   "photo": "pokhara",
+   "kicker": "Kathmandu · Pokhara · Nagarkot",
+   "text": "Nepal in 4 days",
+   "sub": "Lakes, temples, two sunrises.",
+   "seconds": 4,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-phewa-boats",
+   "text": "Phewa Lake, Pokhara",
+   "sub": "Day 2: west via Manakamana.",
+   "seconds": 3.5,
+   "move": "left"
+  },
+  {
+   "photo": "sarangkot",
+   "text": "Sunrise at Sarangkot",
+   "sub": "Day 3: high above Pokhara.",
+   "seconds": 4,
+   "move": "out"
+  },
+  {
+   "photo": "nagarkot",
+   "text": "Sunrise at Nagarkot",
+   "sub": "Day 4: one last Himalayan dawn.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "end": true,
+   "photo": "pokhara",
+   "text": "Your family's short Nepal break",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}
