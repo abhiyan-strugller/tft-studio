@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-07-manaslu-expedition",
+ "seed": 2963,
+ "slides": [
+  {
+   "photo": "exp-manaslu",
+   "kicker": "Manaslu Expedition",
+   "text": "The world's eighth-highest peak",
+   "sub": "8,163 m. 43 days, private.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-exp-manaslu-glacier",
+   "text": "Fly straight to Sama Goan",
+   "sub": "Day 3: by helicopter, 3,535 m.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-exp-manaslu-bc",
+   "text": "Base Camp, 4,800 m",
+   "sub": "After three days of acclimatisation.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-exp-manaslu-high",
+   "text": "Four high camps, then the top",
+   "sub": "Camp 4 at 7,400 m. Oxygen from Camp 3.",
+   "seconds": 4,
+   "move": "out"
+  },
+  {
+   "end": true,
+   "photo": "exp-manaslu",
+   "text": "Spring permits open a year ahead",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}

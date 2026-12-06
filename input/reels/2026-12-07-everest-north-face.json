@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-07-everest-north-face",
+ "seed": 7417,
+ "slides": [
+  {
+   "photo": "gallery-exp-tibet-tingri",
+   "kicker": "Everest Expedition · North Face",
+   "text": "Everest, from the Tibet side",
+   "sub": "60 days, private to your team.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-tibet",
+   "text": "Across the Tibetan plateau",
+   "sub": "Days 4–6: Nyalam, Tingri, Rongbuk.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-exp-tibet-northface",
+   "text": "Rongbuk Base Camp, 5,154 m",
+   "sub": "Yaks carry loads on to 6,400 m.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "exp-everest-tibet",
+   "text": "No Khumbu Icefall here",
+   "sub": "The North Col, then the Northeast Ridge.",
+   "seconds": 4,
+   "move": "in"
+  },
+  {
+   "end": true,
+   "photo": "gallery-exp-tibet-northface",
+   "text": "Plan a year ahead for Tibet permits",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}
