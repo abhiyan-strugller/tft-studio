@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-08-mardi-himal",
+ "seed": 8124,
+ "slides": [
+  {
+   "photo": "gallery-trek-mardi-fishtail",
+   "kicker": "Mardi Himal Trek · 9 days",
+   "text": "The quiet trail above Pokhara",
+   "sub": "Straight towards Machhapuchhre.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "trek-mardi",
+   "text": "Forest, then open ridge",
+   "sub": "Day 5: High Camp, 3,590 m.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-trek-mardi-auscamp",
+   "text": "Base Camp, 4,500 m",
+   "sub": "Day 6: right under the Fishtail.",
+   "seconds": 4,
+   "move": "out"
+  },
+  {
+   "photo": "gallery-trek-mardi-siding",
+   "text": "Down through the villages",
+   "sub": "Day 7: High Camp to Siding.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "end": true,
+   "photo": "gallery-annapurna-sunrise",
+   "text": "Quieter than the classic routes",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}

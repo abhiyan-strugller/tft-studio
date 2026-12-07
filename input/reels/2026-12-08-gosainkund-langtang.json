@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-08-gosainkund-langtang",
+ "seed": 5307,
+ "slides": [
+  {
+   "photo": "trek-gosainkund",
+   "kicker": "Langtang · Gosainkund · Helambu",
+   "text": "A lake holy to Lord Shiva",
+   "sub": "Gosainkund, 4,380 m.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-trek-langtang-lirung",
+   "text": "First, the Langtang Valley",
+   "sub": "Day 5: Kyanjin Gompa, 3,870 m.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-trek-langtang-yak",
+   "text": "Yak country",
+   "sub": "Day 6: acclimatise on Kyanjin Ri.",
+   "seconds": 3.5,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-trek-gosai-laurebina",
+   "text": "Over the Laurebina Pass",
+   "sub": "Day 11: 4,610 m, then down to Helambu.",
+   "seconds": 4,
+   "move": "out"
+  },
+  {
+   "end": true,
+   "photo": "gallery-trek-langtang-lirung",
+   "text": "Three valleys, one private trek",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}
