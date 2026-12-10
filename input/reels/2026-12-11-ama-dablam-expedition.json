@@ -1,0 +1,44 @@
+{
+ "slug": "2026-12-11-ama-dablam-expedition",
+ "seed": 1211,
+ "slides": [
+  {
+   "photo": "gallery-exp-ama-climbing",
+   "kicker": "Ama Dablam, 6,856 m",
+   "text": "The Mother's Necklace",
+   "sub": "Nepal's most beautiful technical peak.",
+   "seconds": 4.5,
+   "move": "in",
+   "focus_x": 0.78
+  },
+  {
+   "photo": "gallery-trek-ebc-namche",
+   "text": "Fly to Lukla, walk to Namche",
+   "sub": "With a rest day to acclimatise.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-exp-ama-khumbu",
+   "text": "Base camp at 4,570 m",
+   "sub": "Day 9, then technical training.",
+   "seconds": 4,
+   "move": "out"
+  },
+  {
+   "photo": "gallery-exp-ama-pheriche",
+   "text": "The Southwest Ridge",
+   "sub": "Three camps and the Yellow Tower.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "end": true,
+   "photo": "gallery-exp-ama-climbing",
+   "text": "Plan your Ama Dablam climb",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4,
+   "focus_x": 0.78
+  }
+ ]
+}

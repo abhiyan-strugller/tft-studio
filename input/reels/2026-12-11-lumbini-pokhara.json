@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-11-lumbini-pokhara",
+ "seed": 6243,
+ "slides": [
+  {
+   "photo": "lumbini",
+   "kicker": "Lumbini & Pokhara",
+   "text": "Where the Buddha was born",
+   "sub": "And Pokhara's lakes, in 7 days.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "nagarkot",
+   "text": "Sunrise at Nagarkot",
+   "sub": "Day 3, over the Himalaya.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-phewa-boats",
+   "text": "Boating on Phewa Lake",
+   "sub": "Pokhara, beneath the Annapurnas.",
+   "seconds": 4,
+   "move": "out"
+  },
+  {
+   "photo": "sarangkot",
+   "text": "Dawn at Sarangkot",
+   "sub": "Day 4, before the lake.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "end": true,
+   "photo": "pokhara",
+   "text": "Plan your Lumbini trip",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}
