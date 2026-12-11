@@ -1,0 +1,44 @@
+{
+ "slug": "2026-12-12-upper-dolpo",
+ "seed": 2741,
+ "slides": [
+  {
+   "photo": "gallery-trek-dolpo-phoksundo",
+   "kicker": "Upper Dolpo Trek",
+   "text": "Phoksundo Lake, 3,611 m",
+   "sub": "Day 7 of 26.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-trek-dolpo-shey",
+   "text": "Nepal's most remote corner",
+   "sub": "No roads: fly to Juphal, then walk.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-trek-dolpo-kangla",
+   "text": "A full camping trek",
+   "sub": "Tents, cook, crew and every meal.",
+   "seconds": 4,
+   "move": "left",
+   "focus_x": 0.55
+  },
+  {
+   "photo": "gallery-trek-dolpo-saldang",
+   "text": "Where the Bon faith lives on",
+   "sub": "Tibet's pre-Buddhist religion.",
+   "seconds": 4.5,
+   "move": "out",
+   "focus_x": 0.72
+  },
+  {
+   "end": true,
+   "photo": "trek-dolpo",
+   "text": "Plan your Upper Dolpo trek",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}

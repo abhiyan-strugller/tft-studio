@@ -1,0 +1,45 @@
+{
+ "slug": "2026-12-12-everest-three-passes",
+ "seed": 8317,
+ "slides": [
+  {
+   "photo": "gallery-trek-gokyo-lake",
+   "kicker": "Everest Three Pass Trek",
+   "text": "Three passes above 5,300 m",
+   "sub": "Kongma La, Cho La, Renjo La.",
+   "seconds": 4.5,
+   "move": "in",
+   "focus_x": 0.5
+  },
+  {
+   "photo": "gallery-trek-ebc-namche",
+   "text": "Namche Bazaar, 3,440 m",
+   "sub": "Days 3–4: climb, then rest.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-trek-3pass-chhukung",
+   "text": "Kongma La, 5,535 m",
+   "sub": "Day 9: the highest of the three.",
+   "seconds": 4,
+   "move": "right",
+   "focus_x": 0.3
+  },
+  {
+   "photo": "gallery-trek-ebc-kalapathar",
+   "text": "Kala Patthar, 5,545 m",
+   "sub": "Day 11: face to face with Everest.",
+   "seconds": 4.5,
+   "move": "out",
+   "focus_x": 0.55
+  },
+  {
+   "end": true,
+   "photo": "gallery-trek-ebc-tengboche",
+   "text": "Plan your Three Pass trek",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}
