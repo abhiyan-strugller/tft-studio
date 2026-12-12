@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-13-langtang-rebuilt",
+ "seed": 5521,
+ "slides": [
+  {
+   "photo": "gallery-trek-langtang-lirung",
+   "kicker": "Langtang Valley Trek · 10 days",
+   "text": "Langtang, the valley that rebuilt",
+   "sub": "After the 2015 earthquake.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-trek-langtang-yak",
+   "text": "New teahouses, old yak trails",
+   "sub": "Day 4 — Langtang Village, 3,430 m.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-trek-langtang-kyanjin",
+   "text": "Kyanjin Gompa, 3,870 m",
+   "sub": "Day 5, at the head of the valley.",
+   "seconds": 4,
+   "move": "out"
+  },
+  {
+   "photo": "trek-langtang",
+   "text": "Every night here helps it rebuild",
+   "sub": "No flight: 7–8 hours by road.",
+   "seconds": 4.5,
+   "move": "right"
+  },
+  {
+   "end": true,
+   "photo": "gallery-trek-langtang-lirung",
+   "text": "Plan your Langtang trek",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}

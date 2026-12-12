@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-13-bhutan-7-days",
+ "seed": 3197,
+ "slides": [
+  {
+   "photo": "gallery-bhutan-tigernest",
+   "kicker": "Bhutan · 7 days",
+   "text": "The complete Bhutan journey",
+   "sub": "Paro, Thimphu, Punakha, Tiger's Nest.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "thimphu",
+   "text": "Two unhurried days in Thimphu",
+   "sub": "Days 2–3 in the capital.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "punakha",
+   "text": "Over Dochula Pass to Punakha",
+   "sub": "Day 4 — its riverside dzong.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "blog-tigers-nest-guide-cover",
+   "text": "Day 6: the Tiger's Nest hike",
+   "sub": "Some 900 m above the valley floor.",
+   "seconds": 4.5,
+   "move": "out"
+  },
+  {
+   "end": true,
+   "photo": "paro",
+   "text": "Plan your 7 days in Bhutan",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}
