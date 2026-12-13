@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-14-annapurna-circuit",
+ "seed": 7342,
+ "slides": [
+  {
+   "photo": "annapurna",
+   "kicker": "Annapurna Circuit · 19 days",
+   "text": "All the way around Annapurna",
+   "sub": "It begins among the rice fields.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-trek-circuit-manang",
+   "text": "Manang, 3,540 m",
+   "sub": "Days 8–9, with a rest day to acclimatise.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "trek-circuit",
+   "text": "Thorong La, 5,416 m",
+   "sub": "Day 12: a 3 am start, no technical climbing.",
+   "seconds": 4.5,
+   "move": "out"
+  },
+  {
+   "photo": "gallery-trek-circuit-tatopani",
+   "text": "Then the hot springs at Tatopani",
+   "sub": "Day 15, back down at 1,200 m.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "end": true,
+   "photo": "gallery-trek-circuit-manang",
+   "text": "Plan your Annapurna Circuit",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}
