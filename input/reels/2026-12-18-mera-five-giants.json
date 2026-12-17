@@ -1,0 +1,43 @@
+{
+ "slug": "2026-12-18-mera-five-giants",
+ "seed": 761,
+ "slides": [
+  {
+   "photo": "exp-mera-peak",
+   "kicker": "Mera Peak Expedition",
+   "text": "Nepal's highest trekking peak",
+   "sub": "Mera Peak, 6,476 m. 20 days.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-exp-mera-hinku",
+   "text": "Up the Hinku valley",
+   "sub": "Quieter than the Khumbu.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-exp-mera-bc",
+   "text": "Crampons and ropes at camp",
+   "sub": "Training before the summit.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "exp-mera-peak",
+   "text": "Five 8,000 m peaks in one view",
+   "sub": "On a clear summit day: Everest, Lhotse, Cho Oyu, Makalu, Kangchenjunga.",
+   "seconds": 4.5,
+   "move": "out",
+   "focus_x": 0.2
+  },
+  {
+   "end": true,
+   "photo": "gallery-exp-mera-bc",
+   "text": "Plan your first summit",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}

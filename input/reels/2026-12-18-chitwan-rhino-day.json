@@ -1,0 +1,36 @@
+{
+ "slug": "2026-12-18-chitwan-rhino-day",
+ "seed": 437,
+ "slides": [
+  {
+   "photo": "gallery-chitwan-rhino",
+   "kicker": "Chitwan National Park",
+   "text": "A day with the one-horned rhino",
+   "sub": "Days 4–5 of our 7-day Nepal trip.",
+   "seconds": 5,
+   "move": "in"
+  },
+  {
+   "photo": "chitwan",
+   "text": "Jeep safari with a naturalist",
+   "sub": "Rhinos are almost certain on a full day.",
+   "seconds": 5,
+   "move": "left",
+   "focus_x": 0.4
+  },
+  {
+   "photo": "gallery-vid-rhino1",
+   "text": "Canoe, jungle walk, Tharu evening",
+   "sub": "Tigers live here too: possible, never promised.",
+   "seconds": 5,
+   "move": "out"
+  },
+  {
+   "end": true,
+   "photo": "chitwan",
+   "text": "Plan your Chitwan days",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4.5
+  }
+ ]
+}
