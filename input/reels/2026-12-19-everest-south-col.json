@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-19-everest-south-col",
+ "seed": 293,
+ "slides": [
+  {
+   "photo": "gallery-exp-everest-summit",
+   "kicker": "Everest · South Col route",
+   "text": "65 days for one summit",
+   "sub": "8,848 m, the classic route from Nepal.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-exp-lhotse-khumbu",
+   "text": "Base camp at 5,200 m",
+   "sub": "Reached on Day 12, acclimatising on the way.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "exp-everest-nepal",
+   "text": "One climbing Sherpa for every client",
+   "sub": "High camps set up and stocked by the Sherpa team.",
+   "seconds": 4.5,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-exp-everest-lhotse",
+   "text": "Icefall, Western Cwm, Lhotse Face",
+   "sub": "Then the South Col, between Everest and Lhotse.",
+   "seconds": 4.5,
+   "move": "out"
+  },
+  {
+   "end": true,
+   "photo": "gallery-exp-everest-summit",
+   "text": "Plan your Everest a year ahead",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4.5
+  }
+ ]
+}

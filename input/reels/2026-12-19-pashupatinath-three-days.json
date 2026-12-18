@@ -1,0 +1,35 @@
+{
+ "slug": "2026-12-19-pashupatinath-three-days",
+ "seed": 588,
+ "slides": [
+  {
+   "photo": "gallery-vid-temple1",
+   "kicker": "Pashupatinath, Kathmandu",
+   "text": "Three days with Lord Pashupati",
+   "sub": "An unhurried darshan journey.",
+   "seconds": 5,
+   "move": "in"
+  },
+  {
+   "photo": "pashupatinath",
+   "text": "On the banks of the holy Bagmati",
+   "sub": "Morning darshan, puja on request.",
+   "seconds": 5,
+   "move": "left"
+  },
+  {
+   "photo": "tours-pashupatinath-darshan-3",
+   "text": "The evening Bagmati Aarti",
+   "sub": "A place arranged for you on Day 1.",
+   "seconds": 5,
+   "move": "out"
+  },
+  {
+   "end": true,
+   "photo": "gallery-vid-temple1",
+   "text": "Plan your darshan",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4.5
+  }
+ ]
+}
