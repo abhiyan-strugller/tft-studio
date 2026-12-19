@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-20-char-dham-next-season",
+ "seed": 4417,
+ "slides": [
+  {
+   "photo": "tours-char-dham-yatra-from-nepal-cover",
+   "kicker": "Char Dham Yatra · 14 days",
+   "text": "Next season's yatra starts now",
+   "sub": "The dhams open around late April–May.",
+   "seconds": 5,
+   "move": "in"
+  },
+  {
+   "photo": "pashupatinath",
+   "text": "First, darshan at Pashupatinath",
+   "sub": "Day 2, in Kathmandu.",
+   "seconds": 4.5,
+   "move": "left"
+  },
+  {
+   "photo": "tours-char-dham-yatra-from-nepal-1",
+   "text": "Across at Sunauli, on to the Ganga",
+   "sub": "Days 3–4: Haridwar's evening Aarti.",
+   "seconds": 4.5,
+   "move": "right"
+  },
+  {
+   "photo": "tours-char-dham-yatra-from-nepal-2",
+   "text": "Four dhams, then down to Rishikesh",
+   "sub": "Pony, doli or helicopter at Kedarnath.",
+   "seconds": 5,
+   "move": "out"
+  },
+  {
+   "end": true,
+   "photo": "tours-char-dham-yatra-from-nepal-cover",
+   "text": "Plan your Char Dham yatra",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4.5
+  }
+ ]
+}

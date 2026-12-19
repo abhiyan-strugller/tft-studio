@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-20-dolpo-two-passes",
+ "seed": 7093,
+ "slides": [
+  {
+   "photo": "trek-dolpo",
+   "kicker": "Upper Dolpo Trek · 26 days",
+   "text": "No road in. Two passes above 5,000 m.",
+   "sub": "You fly to Juphal, then walk.",
+   "seconds": 5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-trek-dolpo-saldang",
+   "text": "Phoksundo Lake, 3,611 m",
+   "sub": "Day 7, then a rest day beside it.",
+   "seconds": 4.5,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-trek-dolpo-shey",
+   "text": "Over the Kang La, 5,151 m",
+   "sub": "Day 11, down to Shey Gompa.",
+   "seconds": 4.5,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-trek-dolpo-phoksundo",
+   "text": "Tents, cook and crew, every meal",
+   "sub": "A full camping trek, private to you.",
+   "seconds": 4.5,
+   "move": "out"
+  },
+  {
+   "end": true,
+   "photo": "trek-dolpo",
+   "text": "Plan your Upper Dolpo trek",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4.5
+  }
+ ]
+}
