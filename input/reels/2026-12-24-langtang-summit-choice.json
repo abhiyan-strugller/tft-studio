@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-24-langtang-summit-choice",
+ "seed": 9031,
+ "slides": [
+  {
+   "photo": "gallery-trek-langtang-lirung",
+   "kicker": "Langtang Valley · 10 days",
+   "text": "Big mountains, no flight needed",
+   "sub": "The trailhead is a drive from Kathmandu.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-trek-langtang-yak",
+   "text": "Day 4: Langtang Village",
+   "sub": "3,430 m.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-trek-langtang-kyanjin",
+   "text": "Day 5: Kyanjin Gompa",
+   "sub": "3,870 m, at the head of the valley.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "trek-langtang",
+   "text": "Day 6: choose your summit",
+   "sub": "Kyanjin Ri, 4,773 m, or Tserko Ri, 4,984 m.",
+   "seconds": 4.5,
+   "move": "out"
+  },
+  {
+   "end": true,
+   "photo": "gallery-trek-langtang-lirung",
+   "text": "Plan your Langtang trek",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-24-kathmandu-pokhara-six-days",
+ "seed": 2412,
+ "slides": [
+  {
+   "photo": "gallery-phewa-boats",
+   "kicker": "Kathmandu–Pokhara · 6 days",
+   "text": "Nepal in six easy days",
+   "sub": "Private to your family.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "kathmandu-durbar",
+   "text": "Day 2: a full day in Kathmandu",
+   "sub": "Monument entry fees included.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "pokhara",
+   "text": "Day 3: by road to Pokhara",
+   "sub": "With the Manakamana cable car on the way.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "sarangkot",
+   "text": "Day 4: sunrise at Sarangkot",
+   "sub": "Then Pokhara sightseeing.",
+   "seconds": 4.5,
+   "move": "out"
+  },
+  {
+   "end": true,
+   "photo": "gallery-annapurna-sunrise",
+   "text": "Plan your first Nepal trip",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}
