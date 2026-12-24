@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-25-poon-hill-first-trek",
+ "seed": 7342,
+ "slides": [
+  {
+   "photo": "trek-poonhill",
+   "kicker": "Ghorepani Poon Hill · 9 days",
+   "text": "A first Himalayan trek",
+   "sub": "Highest point: Poon Hill, 3,210 m.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-trek-poon-ulleri",
+   "text": "Day 4: up the stone steps",
+   "sub": "To Ghorepani, 2,850 m.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-trek-abc-poonhill",
+   "text": "Day 5: up before dawn",
+   "sub": "Peaks turn gold from Poon Hill.",
+   "seconds": 4.5,
+   "move": "out"
+  },
+  {
+   "photo": "gallery-trek-poon-ghandruk",
+   "text": "Day 6: Ghandruk",
+   "sub": "A living Gurung village, 1,940 m.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "end": true,
+   "photo": "trek-poonhill",
+   "text": "Plan your Poon Hill trek",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}

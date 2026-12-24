@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-25-upper-mustang-walled-city",
+ "seed": 2519,
+ "slides": [
+  {
+   "photo": "trek-mustang",
+   "kicker": "Upper Mustang · 16 days",
+   "text": "A walk to a walled city",
+   "sub": "In Nepal's restricted far north.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "gallery-trek-mustang-desert",
+   "text": "Days 4–7: village by village",
+   "sub": "Chele, Ghami and Tsarang.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-trek-mustang-tsarang",
+   "text": "Monasteries in the cliffs",
+   "sub": "Tibetan culture, largely unchanged.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "photo": "gallery-trek-mustang-lomanthang",
+   "text": "Lo Manthang, 3,840 m",
+   "sub": "Days 8–9: the 15th-century walled city.",
+   "seconds": 4.5,
+   "move": "out"
+  },
+  {
+   "end": true,
+   "photo": "gallery-trek-mustang-kagbeni",
+   "text": "Plan your Upper Mustang trek",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}
