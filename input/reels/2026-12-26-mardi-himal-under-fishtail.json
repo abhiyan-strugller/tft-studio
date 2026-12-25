@@ -1,0 +1,42 @@
+{
+ "slug": "2026-12-26-mardi-himal-under-fishtail",
+ "seed": 2611,
+ "slides": [
+  {
+   "photo": "gallery-trek-mardi-auscamp",
+   "kicker": "Mardi Himal Trek · 9 days",
+   "text": "Nine days to the Fishtail",
+   "sub": "Starting from Pokhara.",
+   "seconds": 4.5,
+   "move": "in"
+  },
+  {
+   "photo": "trek-mardi",
+   "text": "Above the clouds",
+   "sub": "Day 5: High Camp, 3,590 m.",
+   "seconds": 4,
+   "move": "right"
+  },
+  {
+   "photo": "gallery-trek-mardi-fishtail",
+   "text": "Base Camp, 4,500 m",
+   "sub": "Day 6: Machhapuchare fills the sky.",
+   "seconds": 4.5,
+   "move": "out"
+  },
+  {
+   "photo": "gallery-trek-mardi-siding",
+   "text": "Down to the villages",
+   "sub": "Day 7: High Camp to Siding.",
+   "seconds": 4,
+   "move": "left"
+  },
+  {
+   "end": true,
+   "photo": "gallery-annapurna-sunrise",
+   "text": "Plan your Mardi Himal trek",
+   "sub": "WhatsApp +977 985-1007885",
+   "seconds": 4
+  }
+ ]
+}
